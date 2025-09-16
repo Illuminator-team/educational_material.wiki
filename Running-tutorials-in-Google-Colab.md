@@ -27,7 +27,7 @@ Each tutorial includes an initial setup cell that:
 * Clones this repository (for data files needed by the notebooks)
 * Sets the working directory and path for dependencies
 
-⚠️ This cell may take a few minutes to complete.
+⚠️ Note: This cell is configured to run only when a Google Colab environment is detected. The cell may take a few minutes to complete.
 
 All installations and configurations are performed inside the Colab environment, without affecting your local system.
 
