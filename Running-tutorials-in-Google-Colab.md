@@ -24,11 +24,12 @@ You can run the tutorials in this repository directly in **Google Colab**, with 
 
 Each tutorial includes an initial setup cell that:
 * Installs required packages, including the Illuminator
-* Clones this repository to have access to supporting data
+* Clones this repository (for data files needed by the notebooks)
 * Sets the working directory and path for dependencies
-This cell may take a few minutes to complete.
 
-The first cell in each tutorial install all the necessary packages and downloads the data so that the tutorial can run. Note that the cell can take several minutes to execute due to the installation process.
+⚠️ This cell may take a few minutes to complete.
+
+All installations and configurations are performed inside the Colab environment, without affecting your local system.
 
 ```python
 # If running notebook within Google colab, install illuminator and clone educational_material repo to access notebook supporting data
